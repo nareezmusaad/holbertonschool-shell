@@ -1,2 +1,3 @@
 - 0-current_working_directory: prints the current working directory
 - 6-firstdirectory: creates my_first_directory in /tmp
+- 1-listit: lists the contents of the current directory
