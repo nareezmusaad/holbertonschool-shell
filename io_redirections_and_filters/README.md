@@ -1,0 +1,24 @@
+# Shell, I/O Redirections and filters
+- 0-hello_world: prints Hello, World
+- 2-hellofile: displays /etc/passwd
+- 3-twofiles: displays passwd and hosts
+- 4-lastlines: displays the last 10 lines
+- 5-firstlines: displays the first 10 lines
+- 6-third_line: displays the third line of iacta
+- 8-cwd_state: saves ls -la into a file
+- 9-duplicate_last_line: duplicates the last line of iacta
+- 10-no_more_js: deletes all js files
+- 11-directories: counts directories
+- 12-newest_files: displays the 10 newest files
+- 13-unique: prints words that appear once
+- 14-findthatword: displays lines containing root
+- 15-countthatword: counts lines containing bin
+- 16-whatsnext: displays root lines and 3 lines after
+- 17-hidethisword: displays lines without bin
+- 18-letteronly: displays lines starting with a letter
+- 19-AZ: replaces A with Z and c with e
+- 20-hiago: removes c and C
+- 21-reverse: reverses the input
+- 22-users_and_homes: displays users and homes sorted
+- 1-confused_smiley: displays a confused smiley
+- 7-file: creates a file with special characters in its name
